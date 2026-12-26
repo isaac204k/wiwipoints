@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "waypoints",
+  "version": "${version}",
+  "name": "Waypoints",
+  "description": "Waypoints con menú, iconos, HUD movible, avisos y ajustes. Abre el menú con la tecla I.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.waypoints.WaypointsClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
